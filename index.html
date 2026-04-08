@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐱 Neko Reminder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Neko.js Pet (always running around) -->
+    <div id="neko-container"></div>
+
+    <!-- Custom PNG Pet (only shows for reminders) -->
+    <div id="customPetContainer" class="custom-pet-container">
+        <img id="customPet" src="assets/image/neko.png" alt="Reminder Pet" class="custom-pet">
+        <div id="petDialogue" class="pet-dialogue">
+            <span id="dialogueText">🐱</span>
+        </div>
+    </div>
+
+    <!-- Audio -->
+    <audio id="meowSound" src="assets/sound/dragon-studio-cat-meow-401729.mp3" preload="auto"></audio>
+
+    <!-- App -->
+    <div class="app">
+        <h1>🐱 Neko Reminder</h1>
+        
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Enter task...">
+            <input type="time" id="timeInput">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <button id="testBtn" class="test-btn"> Test Reminder</button>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Neko.js Library -->
+    <script src="https://louisabraham.github.io/nekojs/neko.js" data-autostart></script>
+    <script src="script.js"></script>
+</body>
+</html>
